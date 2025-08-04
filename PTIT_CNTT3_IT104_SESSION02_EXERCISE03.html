@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>typeConsole Example</title>
+</head>
+<body>
+  <script>
+    const typeConsole = (type = "log") => {
+      if (["log", "warn", "error"].includes(type)) {
+        console[type](`Đây là type: ${type}`);
+      } else {
+        console.log(`Type "${type}" không hợp lệ. Sử dụng console.log mặc định.`);
+      }
+    };
+
+    typeConsole();         
+    typeConsole("warn");   // Sử dụng console.warn
+    typeConsole("error");  // Sử dụng console.error
+    typeConsole("info");   // Không hợp lệ → in bằng console.log
+  </script>
+</body>
+</html>

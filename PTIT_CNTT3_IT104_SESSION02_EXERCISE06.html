@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <title>Kiểm tra kết thúc chuỗi</title>
+</head>
+<body>
+  <h2>Kiểm tra chuỗi kết thúc bằng từ khóa (Console)</h2>
+
+  <script>
+    const checkEndString = (longStr, shortStr) => {
+      return longStr.endsWith(shortStr);
+    };
+
+    console.log(checkEndString("Hello, World!", "Hello"));   // false
+    console.log(checkEndString("Hi there!", "there!"));      // true
+  </script>
+</body>
+</html>

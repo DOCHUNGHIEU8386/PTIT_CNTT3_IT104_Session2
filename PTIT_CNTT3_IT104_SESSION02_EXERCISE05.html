@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <title>Quản lý danh bạ - ES6</title>
+</head>
+<body>
+  <h2>Chương trình Quản lý Danh bạ (Console)</h2>
+
+  <script>
+    // Mảng danh bạ rỗng
+    const phoneBooks = [];
+
+    // Hàm thêm liên hệ 
+    const addContact = (name, phone, email) => {
+      const contact = { name, phone, email };
+      phoneBooks.push(contact);
+    };
+
+    // Hàm hiển thị danh bạ 
+    const displayContact = () => {
+      console.log("------ DANH BẠ ------");
+      if (phoneBooks.length === 0) {
+        console.log("Danh bạ trống.");
+        return;
+      }
+      for (const contact of phoneBooks) {
+        console.log(`Tên: ${contact.name} | SĐT: ${contact.phone} | Email: ${contact.email}`);
+      }
+    };
+
+    addContact("Hiếu", "0987654321", "hieu@example.com");
+    addContact("Linh", "0901234567", "linh@example.com");
+
+    // Gọi hàm hiển thị
+    displayContact();
+  </script>
+</body>
+</html>

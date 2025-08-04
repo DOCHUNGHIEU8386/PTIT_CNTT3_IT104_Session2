@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Tính tổng số chẵn</title>
+</head>
+<body>
+  <h2>Tính tổng các số chẵn trong mảng</h2>
+  <p>Kết quả sẽ hiển thị trong console</p>
+
+  <script>
+    // Định nghĩa hàm sum với for...of và ES6
+    const sum = (arr) => {
+      let total = 0;
+      for (const number of arr) {
+        if (number % 2 === 0) {
+          total += number;
+        }
+      }
+      return total;
+    };
+
+    // Kiểm tra hàm
+    console.log("Tổng số chẵn trong [1, 2, 3, 4, 5, 6] là:", sum([1, 2, 3, 4, 5, 6])); 
+  </script>
+</body>
+</html>

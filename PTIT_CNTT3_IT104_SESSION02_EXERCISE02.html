@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Greeting with Weather</title>
+</head>
+<body>
+  <h2>Chào người dùng dựa theo thời tiết</h2>
+  <p>Kết quả được in ra console </p>
+
+  <script>
+    // Hàm sử dụng template literals và xử lý điều kiện
+    const greetingWithWeather = (name, weather) => {
+      if (weather === "sunny") {
+        return `Chào ${name}! Hôm nay trời nắng tuyệt vời!`;
+      } else if (weather === "rainy") {
+        return `Chào ${name}! Hôm nay trời mưa, hãy mang theo ô!`;
+      } else {
+        return `Chào ${name}! Hôm nay thời tiết không xác định.`;
+      }
+    };
+
+    // Kiểm tra hàm
+    console.log(greetingWithWeather("Hiếu", "sunny"));
+    console.log(greetingWithWeather("Phương", "rainy"));
+    console.log(greetingWithWeather("Ngọc", "cloudy"));
+  </script>
+</body>
+</html>
